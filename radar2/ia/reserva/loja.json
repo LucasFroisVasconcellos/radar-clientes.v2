@@ -1,0 +1,122 @@
+{
+ "nome": "Loja",
+ "visual": "geral",
+ "chaves": [
+  "loja",
+  "roupa",
+  "moda",
+  "boutique",
+  "calcad",
+  "movei",
+  "moveis",
+  "presente",
+  "papelaria",
+  "floricultura",
+  "otica",
+  "joia",
+  "farmacia",
+  "mercado",
+  "variedade"
+ ],
+ "titulos": [
+  "Venha ver de perto",
+  "Tem coisa boa em {cidade}",
+  "Achou o que procurava?",
+  "Escolha com calma",
+  "Novidades em {nome}"
+ ],
+ "apoios": [
+  "Pergunte pelo WhatsApp se temos o que você procura.",
+  "Veja o que você encontra na loja e fale com a gente.",
+  "{nome} fica em {cidade}. Passe para conhecer.",
+  "Mande uma foto do que quer e a gente procura."
+ ],
+ "servicos": [
+  [
+   "Novidades",
+   "Pergunte o que chegou nesta semana."
+  ],
+  [
+   "Presentes",
+   "Ideias para cada ocasião."
+  ],
+  [
+   "Encomendas",
+   "Não achou? A gente vê se consegue."
+  ],
+  [
+   "Atendimento pelo WhatsApp",
+   "Peça fotos e tire dúvidas."
+  ]
+ ],
+ "diferenciais": [
+  [
+   "Pergunte antes de vir",
+   "Mande mensagem e veja se temos."
+  ],
+  [
+   "Ajuda para escolher",
+   "Conte para quem é e a gente sugere."
+  ],
+  [
+   "Sem pressa",
+   "Olhe, pergunte e decida com calma."
+  ]
+ ],
+ "perguntas": [
+  [
+   "Vocês reservam?",
+   "Pergunte pelo WhatsApp e combine a retirada."
+  ],
+  [
+   "Fazem entrega?",
+   "Mande seu endereço no WhatsApp e confirme."
+  ],
+  [
+   "Como é a troca?",
+   "Pergunte as condições antes de comprar."
+  ]
+ ],
+ "chamadas": [
+  [
+   "Procurando algo?",
+   "Mande uma foto ou descreva no WhatsApp."
+  ],
+  [
+   "Passe na loja ou chame",
+   "A gente ajuda a escolher."
+  ]
+ ],
+ "comuns": [
+  "novidade",
+  "presente",
+  "encomenda",
+  "atendimento",
+  "roupa",
+  "calcado",
+  "acessorio",
+  "movel",
+  "papelaria",
+  "flor",
+  "buque",
+  "arranjo",
+  "oculos",
+  "lente",
+  "joia",
+  "ajuste",
+  "embalagem",
+  "entrega",
+  "infantil",
+  "feminino",
+  "masculino",
+  "decoracao",
+  "cesta",
+  "reserva",
+  "perfume",
+  "cama",
+  "mesa",
+  "banho"
+ ],
+ "imagem_capa": "small charming retail shop interior with shelves, daylight, no people, no signs",
+ "imagem_item": "neatly arranged gift boxes on a plain surface"
+}

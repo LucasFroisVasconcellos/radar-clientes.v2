@@ -1,0 +1,82 @@
+[
+  {
+    "chave": "caro",
+    "titulo": "Está caro",
+    "entender": "Texto de exemplo: mostre que ouviu e repita o valor com as palavras da pessoa.",
+    "responder": "Texto de exemplo: responda sobre o valor com um fato, sem prometer resultado.",
+    "provar": "{fato} Texto de exemplo: mostre a amostra ou a proposta.",
+    "perguntar": "O que precisa entrar no trabalho para ele valer a pena?"
+  },
+  {
+    "chave": "sem_tempo",
+    "titulo": "Estou sem tempo",
+    "entender": "Texto de exemplo: mostre que ouviu e repita a falta de tempo com as palavras da pessoa.",
+    "responder": "Texto de exemplo: responda sobre a falta de tempo com um fato, sem prometer resultado.",
+    "provar": "{fato} Texto de exemplo: mostre a amostra ou a proposta.",
+    "perguntar": "Que dia fica bom para conversar?"
+  },
+  {
+    "chave": "manda_whatsapp",
+    "titulo": "Manda no WhatsApp",
+    "entender": "Texto de exemplo: mostre que ouviu e repita o canal preferido com as palavras da pessoa.",
+    "responder": "Texto de exemplo: responda sobre o canal preferido com um fato, sem prometer resultado.",
+    "provar": "{fato} Texto de exemplo: mostre a amostra ou a proposta.",
+    "perguntar": "Posso mandar neste número?"
+  },
+  {
+    "chave": "vou_pensar",
+    "titulo": "Vou pensar",
+    "entender": "Texto de exemplo: mostre que ouviu e repita a dúvida com as palavras da pessoa.",
+    "responder": "Texto de exemplo: responda sobre a dúvida com um fato, sem prometer resultado.",
+    "provar": "{fato} Texto de exemplo: mostre a amostra ou a proposta.",
+    "perguntar": "Ficou alguma pergunta sem resposta?"
+  },
+  {
+    "chave": "ja_tem_quem_cuida",
+    "titulo": "Já tenho quem cuida disso",
+    "entender": "Texto de exemplo: mostre que ouviu e repita quem já cuida disso com as palavras da pessoa.",
+    "responder": "Texto de exemplo: responda sobre quem já cuida disso com um fato, sem prometer resultado.",
+    "provar": "{fato} Texto de exemplo: mostre a amostra ou a proposta.",
+    "perguntar": "Existe alguma parte em que eu possa ajudar?"
+  },
+  {
+    "chave": "ja_tem_site",
+    "titulo": "Já tenho site",
+    "entender": "Texto de exemplo: mostre que ouviu e repita o site atual com as palavras da pessoa.",
+    "responder": "Texto de exemplo: responda sobre o site atual com um fato, sem prometer resultado.",
+    "provar": "{fato} Texto de exemplo: mostre a amostra ou a proposta.",
+    "perguntar": "O que você mudaria nele?"
+  },
+  {
+    "chave": "usa_instagram",
+    "titulo": "Uso o Instagram",
+    "entender": "Texto de exemplo: mostre que ouviu e repita o uso da rede social com as palavras da pessoa.",
+    "responder": "Texto de exemplo: responda sobre o uso da rede social com um fato, sem prometer resultado.",
+    "provar": "{fato} Texto de exemplo: mostre a amostra ou a proposta.",
+    "perguntar": "O que as pessoas mais perguntam por lá?"
+  },
+  {
+    "chave": "site_nao_traz",
+    "titulo": "Site não traz cliente",
+    "entender": "Texto de exemplo: mostre que ouviu e repita o resultado esperado com as palavras da pessoa.",
+    "responder": "Texto de exemplo: responda sobre o resultado esperado com um fato, sem prometer resultado.",
+    "provar": "{fato} Texto de exemplo: mostre a amostra ou a proposta.",
+    "perguntar": "O que você espera de um site?"
+  },
+  {
+    "chave": "ja_tentou",
+    "titulo": "Já tentei e não deu certo",
+    "entender": "Texto de exemplo: mostre que ouviu e repita a experiência anterior com as palavras da pessoa.",
+    "responder": "Texto de exemplo: responda sobre a experiência anterior com um fato, sem prometer resultado.",
+    "provar": "{fato} Texto de exemplo: mostre a amostra ou a proposta.",
+    "perguntar": "O que não funcionou daquela vez?"
+  },
+  {
+    "chave": "negocio_pequeno",
+    "titulo": "Meu negócio é pequeno",
+    "entender": "Texto de exemplo: mostre que ouviu e repita o tamanho do negócio com as palavras da pessoa.",
+    "responder": "Texto de exemplo: responda sobre o tamanho do negócio com um fato, sem prometer resultado.",
+    "provar": "{fato} Texto de exemplo: mostre a amostra ou a proposta.",
+    "perguntar": "O que é essencial para começar?"
+  }
+]

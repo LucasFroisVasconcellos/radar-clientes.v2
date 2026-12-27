@@ -1,0 +1,122 @@
+{
+ "nome": "Pet shop",
+ "visual": "petshop",
+ "chaves": [
+  "pet",
+  "veterinari",
+  "banho e tosa",
+  "racao",
+  "animal",
+  "animais"
+ ],
+ "titulos": [
+  "Cuidado de verdade para o seu pet",
+  "Banho, tosa e carinho em {cidade}",
+  "Seu melhor amigo em boas mãos",
+  "Pet limpo, cheiroso e feliz",
+  "Tudo para quem abana o rabo"
+ ],
+ "apoios": [
+  "Combine o banho pelo WhatsApp e tire suas dúvidas.",
+  "Do banho à ração, num lugar só.",
+  "{nome} cuida de cães e gatos em {cidade}.",
+  "Conte sobre o seu pet e veja o que ele precisa."
+ ],
+ "servicos": [
+  [
+   "Banho",
+   "Com secagem e escovação."
+  ],
+  [
+   "Tosa",
+   "Higiênica ou completa."
+  ],
+  [
+   "Corte de unhas",
+   "Rápido e com cuidado."
+  ],
+  [
+   "Limpeza de ouvidos",
+   "Parte da rotina de higiene."
+  ],
+  [
+   "Ração e petiscos",
+   "Para cães e gatos."
+  ],
+  [
+   "Acessórios",
+   "Coleiras, camas e brinquedos."
+  ],
+  [
+   "Escovação",
+   "Para tirar nós e pelos soltos."
+  ],
+  [
+   "Hidratação da pelagem",
+   "Pelo macio por mais tempo."
+  ]
+ ],
+ "diferenciais": [
+  [
+   "Combine antes",
+   "Chame no WhatsApp e escolha o horário do banho."
+  ],
+  [
+   "Conte como ele é",
+   "Medo, alergia ou pelo sensível: avise e a gente se prepara."
+  ],
+  [
+   "Cães e gatos",
+   "Cuidado diferente para cada um."
+  ]
+ ],
+ "perguntas": [
+  [
+   "Preciso marcar o banho?",
+   "Chame no WhatsApp e veja o horário livre."
+  ],
+  [
+   "Buscam o pet em casa?",
+   "Pergunte pelo WhatsApp se atendemos o seu endereço."
+  ],
+  [
+   "O que levar?",
+   "A guia e, se tiver, a carteira de vacinação."
+  ]
+ ],
+ "chamadas": [
+  [
+   "Seu pet merece um banho hoje",
+   "Mande uma mensagem e combine o horário."
+  ],
+  [
+   "Conte sobre o seu pet",
+   "Nome, tamanho e o que ele precisa. A gente responde."
+  ]
+ ],
+ "comuns": [
+  "banho",
+  "tosa",
+  "unha",
+  "ouvido",
+  "racao",
+  "petisco",
+  "acessorio",
+  "coleira",
+  "cama",
+  "brinquedo",
+  "escovacao",
+  "hidratacao",
+  "vacina",
+  "consulta",
+  "veterinari",
+  "hotel",
+  "creche",
+  "passeio",
+  "taxi",
+  "remedio",
+  "aquario"
+ ],
+ "imagem_capa": "cheerful small pet shop interior with shelves and a grooming table, soft daylight, no people",
+ "imagem_item": "colorful pet toys, leash and brush on a plain background"
+}

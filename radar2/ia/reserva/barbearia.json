@@ -1,0 +1,114 @@
+{
+ "nome": "Barbearia",
+ "visual": "barbearia",
+ "chaves": [
+  "barbearia",
+  "barbeiro",
+  "barber"
+ ],
+ "titulos": [
+  "Corte e barba em {cidade}",
+  "Cabelo alinhado, barba feita",
+  "Sua barbearia em {cidade}",
+  "Senta, relaxa e sai de corte novo",
+  "Corte na régua, conversa boa"
+ ],
+ "apoios": [
+  "Escolha o serviço, chame no WhatsApp e combine um horário.",
+  "Cabelo, barba e sobrancelha no mesmo lugar.",
+  "Venha como está. Do acabamento a gente cuida.",
+  "Veja o que {nome} faz e marque pelo WhatsApp."
+ ],
+ "servicos": [
+  [
+   "Corte masculino",
+   "Na máquina, na tesoura ou nos dois."
+  ],
+  [
+   "Barba",
+   "Desenho, navalha e toalha quente."
+  ],
+  [
+   "Corte e barba",
+   "Os dois na mesma visita."
+  ],
+  [
+   "Sobrancelha",
+   "Limpeza e alinhamento."
+  ],
+  [
+   "Corte infantil",
+   "Com paciência para os pequenos."
+  ],
+  [
+   "Pigmentação",
+   "Para preencher falhas da barba ou do corte."
+  ],
+  [
+   "Acabamento",
+   "Pezinho e contorno entre um corte e outro."
+  ],
+  [
+   "Hidratação",
+   "Cuidado para o cabelo e para a barba."
+  ]
+ ],
+ "diferenciais": [
+  [
+   "Combine pelo WhatsApp",
+   "Você pergunta, escolhe o horário e recebe a resposta na conversa."
+  ],
+  [
+   "Corte do seu jeito",
+   "Traga uma foto ou descreva o que quer."
+  ],
+  [
+   "No seu bairro",
+   "Perto de casa, sem precisar ir longe."
+  ]
+ ],
+ "perguntas": [
+  [
+   "Preciso marcar horário?",
+   "Chame no WhatsApp antes de vir e veja se há horário livre."
+  ],
+  [
+   "Quais as formas de pagamento?",
+   "Pergunte pelo WhatsApp as formas aceitas."
+  ],
+  [
+   "Atende criança?",
+   "Pergunte pelo WhatsApp e combine um horário."
+  ]
+ ],
+ "chamadas": [
+  [
+   "Bora dar um trato no visual?",
+   "Mande uma mensagem e combine o seu horário."
+  ],
+  [
+   "Seu próximo corte começa numa mensagem",
+   "Diga o dia que fica bom para você."
+  ]
+ ],
+ "comuns": [
+  "corte",
+  "cabelo",
+  "barba",
+  "sobrancelha",
+  "bigode",
+  "navalha",
+  "degrade",
+  "pigmentacao",
+  "acabamento",
+  "hidratacao",
+  "toalha",
+  "infantil",
+  "luzes",
+  "platinado",
+  "relaxamento",
+  "pezinho"
+ ],
+ "imagem_capa": "interior of a small neighborhood barbershop, vintage leather chair, warm light, empty room",
+ "imagem_item": "barber tools on a dark wooden counter"
+}

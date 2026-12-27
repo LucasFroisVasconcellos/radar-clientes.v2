@@ -1,0 +1,132 @@
+{
+ "nome": "Lanchonete",
+ "visual": "lanchonete",
+ "chaves": [
+  "lanch",
+  "hamburg",
+  "burger",
+  "pastel",
+  "hot dog",
+  "cachorro quente",
+  "acai",
+  "sorvet",
+  "salgad",
+  "pizza",
+  "food"
+ ],
+ "titulos": [
+  "Bateu a fome em {cidade}?",
+  "Lanche feito na hora",
+  "Chegou a hora do lanche",
+  "Fome grande, lanche maior",
+  "Peça, sente e aproveite"
+ ],
+ "apoios": [
+  "Veja o que tem em {nome} e peça pelo WhatsApp.",
+  "Escolha o lanche e combine a retirada ou a entrega.",
+  "Pão quente, recheio caprichado e bebida gelada.",
+  "Veja os lanches e chame no WhatsApp."
+ ],
+ "servicos": [
+  [
+   "Hambúrguer",
+   "Na chapa, com o recheio que você escolher."
+  ],
+  [
+   "X-salada",
+   "Queijo, alface e tomate."
+  ],
+  [
+   "Porções",
+   "Batata frita e outras para dividir."
+  ],
+  [
+   "Hot dog",
+   "Simples ou completo."
+  ],
+  [
+   "Pastel",
+   "Frito na hora."
+  ],
+  [
+   "Sucos",
+   "Naturais, da fruta."
+  ],
+  [
+   "Bebidas",
+   "Refrigerante e água."
+  ],
+  [
+   "Açaí",
+   "Na tigela ou no copo."
+  ]
+ ],
+ "diferenciais": [
+  [
+   "Peça pelo WhatsApp",
+   "Mande o pedido e receba a confirmação na conversa."
+  ],
+  [
+   "Do seu jeito",
+   "Sem cebola? Com mais queijo? É só avisar."
+  ],
+  [
+   "Para comer aqui ou levar",
+   "Escolha o que for melhor para você."
+  ]
+ ],
+ "perguntas": [
+  [
+   "Vocês entregam?",
+   "Mande seu endereço no WhatsApp e confirme a entrega."
+  ],
+  [
+   "Dá para mudar o lanche?",
+   "Diga no pedido o que quer tirar ou colocar."
+  ],
+  [
+   "Quais as formas de pagamento?",
+   "Pergunte pelo WhatsApp as formas aceitas."
+  ]
+ ],
+ "chamadas": [
+  [
+   "Já escolheu o seu?",
+   "Mande o pedido pelo WhatsApp."
+  ],
+  [
+   "A chapa está esperando",
+   "Chame no WhatsApp e faça o seu pedido."
+  ]
+ ],
+ "comuns": [
+  "hamburguer",
+  "lanche",
+  "x-",
+  "porcao",
+  "batata",
+  "hot dog",
+  "cachorro",
+  "pastel",
+  "suco",
+  "bebida",
+  "refrigerante",
+  "acai",
+  "salgado",
+  "coxinha",
+  "pizza",
+  "sorvete",
+  "milk shake",
+  "misto",
+  "beirute",
+  "combo",
+  "sobremesa",
+  "cafe",
+  "vitamina",
+  "tapioca",
+  "crepe",
+  "esfiha"
+ ],
+ "imagem_capa": "casual burger diner counter, warm lights, stools, no people, no signs",
+ "imagem_item": "burger and fries on parchment paper, top view"
+}

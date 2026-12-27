@@ -1,0 +1,20 @@
+import w from "./worker.js"; import assert from "node:assert/strict";
+const C = "abcdefghijklmnopqrstuv", agora = Date.now() / 1000; let mapa, espera;
+const kv = { async get(k, t) { const v = mapa.get(k); return v ? v.v : null; }, async getWithMetadata(k) { const v = mapa.get(k); return v ? { value: v.v, metadata: v.m } : { value: null, metadata: null }; }, async put(k, v, o) { mapa.set(k, { v, o }); } };
+const ir = async (p, o = {}) => { espera = []; const r = await w.fetch(new Request("https://x.dev" + p, { headers: { "User-Agent": "Mozilla/5.0" }, ...o }), { AMOSTRAS: kv }, { waitUntil: (x) => espera.push(x) }); await Promise.all(espera); return r; };
+const por = (exp) => { mapa = new Map([["a:" + C, { v: "<h1>oi</h1>", m: { expira: exp } }]]); };
+por(agora + 100);
+let r = await ir("/a/" + C); assert.equal(r.status, 200); assert.equal(await r.text(), "<h1>oi</h1>");
+assert.match(r.headers.get("X-Robots-Tag"), /noindex/); assert.match(r.headers.get("Content-Security-Policy"), /script-src 'none'/); assert.equal(mapa.get("c:" + C).v, "1");
+await ir("/a/" + C, { headers: { "User-Agent": "WhatsApp/2.24" } }); await ir("/a/" + C + "?eu=1"); await ir("/a/" + C, { method: "HEAD" }); assert.equal(mapa.get("c:" + C).v, "1");
+mapa.set("c:" + C, { v: "99" }); await ir("/a/" + C); assert.equal(mapa.get("c:" + C).v, "99");
+por(agora + 100); for (const n of ["/lanchonete-exemplo/", "/a/"]) assert.equal((await ir(n + C + "?eu=1")).status, 200);
+for (const p of ["/" + C, "//" + C, "/Nome/" + C, "/x/y/" + C, "/" + "a".repeat(61) + "/" + C, "/loja/" + C.slice(1), "/loja/"]) assert.equal((await ir(p)).status, 404);
+por(agora - 1); assert.equal((await ir("/a/" + C)).status, 404);
+for (const p of ["/", "/a/curto", "/a/" + C + "/x", "/a/" + C + "/previa.jpg"]) assert.equal((await ir(p)).status, 404);
+assert.equal((await ir("/a/" + C, { method: "POST" })).status, 405);
+por(agora + 100); mapa.get("a:" + C).m.script = "x'; script-src *"; assert.match((await ir("/a/" + C)).headers.get("Content-Security-Policy"), /script-src 'none'/);
+const foto = (exp) => mapa.set("i:" + C, { v: new Uint8Array([1]), m: exp && { expira: exp } });
+foto(agora + 100); assert.equal((await ir("/a/" + C + "/previa.jpg")).status, 200);
+for (const e of [agora - 1, null]) { foto(e); assert.equal((await ir("/a/" + C + "/previa.jpg")).status, 404); }
+console.log("worker: 25 verificacoes passaram");

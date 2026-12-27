@@ -1,0 +1,116 @@
+{
+ "nome": "Clínica",
+ "visual": "geral",
+ "chaves": [
+  "dentist",
+  "odonto",
+  "clinica",
+  "fisioterap",
+  "psicolog",
+  "nutricion",
+  "medic",
+  "saude",
+  "terapia",
+  "fono"
+ ],
+ "titulos": [
+  "Cuidado que começa por ouvir você",
+  "Sua saúde com atenção e calma",
+  "Atendimento em {cidade}, perto de você",
+  "Um cuidado de cada vez",
+  "Tire suas dúvidas e marque a consulta"
+ ],
+ "apoios": [
+  "Chame no WhatsApp para saber como funciona a primeira consulta.",
+  "Veja como {nome} pode ajudar.",
+  "Explicação clara em cada etapa.",
+  "Marque um horário e venha conversar."
+ ],
+ "servicos": [
+  [
+   "Primeira consulta",
+   "Conversa, avaliação e próximos passos."
+  ],
+  [
+   "Avaliação",
+   "Para entender o que você precisa."
+  ],
+  [
+   "Acompanhamento",
+   "Retornos combinados com você."
+  ],
+  [
+   "Orientação",
+   "Cuidados para o dia a dia."
+  ]
+ ],
+ "diferenciais": [
+  [
+   "Você entende cada passo",
+   "Sem palavras difíceis e sem pressa."
+  ],
+  [
+   "Combine pelo WhatsApp",
+   "Tire dúvidas antes de marcar."
+  ],
+  [
+   "Perto de você",
+   "Atendimento em {cidade}."
+  ]
+ ],
+ "perguntas": [
+  [
+   "Como marco uma consulta?",
+   "Chame no WhatsApp e veja os horários."
+  ],
+  [
+   "Atende convênio?",
+   "Pergunte pelo WhatsApp antes de marcar."
+  ],
+  [
+   "O que levar no primeiro dia?",
+   "Um documento e, se tiver, exames recentes."
+  ]
+ ],
+ "chamadas": [
+  [
+   "Vamos marcar uma conversa?",
+   "Mande uma mensagem e escolha o horário."
+  ],
+  [
+   "Ficou com alguma dúvida?",
+   "Pergunte pelo WhatsApp antes de marcar."
+  ]
+ ],
+ "comuns": [
+  "consulta",
+  "avaliacao",
+  "acompanhamento",
+  "orientacao",
+  "limpeza",
+  "clareamento",
+  "aparelho",
+  "implante",
+  "canal",
+  "protese",
+  "restauracao",
+  "extracao",
+  "fisioterapia",
+  "pilates",
+  "rpg",
+  "psicoterapia",
+  "terapia",
+  "plano alimentar",
+  "nutricional",
+  "exame",
+  "sessao",
+  "retorno",
+  "atendimento",
+  "casal",
+  "infantil",
+  "adulto",
+  "idoso"
+ ],
+ "imagem_capa": "calm modern clinic waiting room, plants, daylight, no people, no signs",
+ "imagem_item": "simple still life of a plant and a folded towel on a light table"
+}

@@ -1,0 +1,132 @@
+{
+ "nome": "Oficina",
+ "visual": "geral",
+ "chaves": [
+  "oficina",
+  "mecanic",
+  "auto",
+  "funilaria",
+  "borrachari",
+  "moto",
+  "pneu",
+  "eletrica automotiva",
+  "lava",
+  "auto eletrica"
+ ],
+ "titulos": [
+  "Seu carro pronto para rodar",
+  "Conserto explicado antes de começar",
+  "Barulho estranho? A gente olha",
+  "Cuide do carro antes que ele pare",
+  "Revisão e conserto em {cidade}"
+ ],
+ "apoios": [
+  "Conte o problema pelo WhatsApp e combine a visita.",
+  "Você entende o que vai ser feito antes de autorizar.",
+  "{nome} cuida do seu carro em {cidade}.",
+  "Do óleo ao freio, veja o que fazemos."
+ ],
+ "servicos": [
+  [
+   "Revisão",
+   "Uma olhada geral antes da viagem."
+  ],
+  [
+   "Troca de óleo",
+   "Com troca do filtro."
+  ],
+  [
+   "Freios",
+   "Pastilhas, discos e fluido."
+  ],
+  [
+   "Suspensão",
+   "Amortecedores, buchas e batentes."
+  ],
+  [
+   "Motor",
+   "Diagnóstico e reparo."
+  ],
+  [
+   "Parte elétrica",
+   "Bateria, alternador e luzes."
+  ],
+  [
+   "Embreagem",
+   "Verificação e troca."
+  ],
+  [
+   "Arrefecimento",
+   "Radiador, mangueiras e aditivo."
+  ]
+ ],
+ "diferenciais": [
+  [
+   "Explicação antes do conserto",
+   "Você sabe o que está errado e decide."
+  ],
+  [
+   "Conte o sintoma",
+   "Descreva o barulho ou mande um vídeo no WhatsApp."
+  ],
+  [
+   "Combine o dia",
+   "Evite espera marcando antes."
+  ]
+ ],
+ "perguntas": [
+  [
+   "Precisa agendar?",
+   "Chame no WhatsApp e combine um dia."
+  ],
+  [
+   "Fazem orçamento?",
+   "Conte o problema pelo WhatsApp e combine a avaliação."
+  ],
+  [
+   "Quanto tempo leva?",
+   "Depende do serviço e da peça. A previsão vem com o orçamento."
+  ]
+ ],
+ "chamadas": [
+  [
+   "Não espere o carro parar",
+   "Conte o que está acontecendo pelo WhatsApp."
+  ],
+  [
+   "Mande o barulho para a gente",
+   "Um vídeo curto já ajuda a entender."
+  ]
+ ],
+ "comuns": [
+  "revisao",
+  "oleo",
+  "freio",
+  "suspensao",
+  "motor",
+  "eletrica",
+  "embreagem",
+  "radiador",
+  "arrefecimento",
+  "pneu",
+  "alinhamento",
+  "balanceamento",
+  "cambagem",
+  "bateria",
+  "ar condicionado",
+  "injecao",
+  "funilaria",
+  "pintura",
+  "polimento",
+  "lavagem",
+  "escapamento",
+  "cambio",
+  "correia",
+  "diagnostico",
+  "scanner",
+  "filtro",
+  "moto"
+ ],
+ "imagem_capa": "clean small car repair workshop, car on a lift, daylight, no people, no logos",
+ "imagem_item": "mechanic tools neatly laid on a workbench"
+}

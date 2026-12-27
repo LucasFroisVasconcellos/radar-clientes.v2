@@ -1,0 +1,108 @@
+{
+ "nome": "Academia",
+ "visual": "geral",
+ "chaves": [
+  "academia",
+  "crossfit",
+  "personal",
+  "pilates",
+  "danca",
+  "luta",
+  "jiu",
+  "muay",
+  "yoga",
+  "esporte"
+ ],
+ "titulos": [
+  "Comece no seu ritmo",
+  "Treinar em {cidade} ficou mais fácil",
+  "O primeiro treino é o mais difícil",
+  "Movimento que cabe na sua rotina",
+  "Mexa-se com {nome}"
+ ],
+ "apoios": [
+  "Chame no WhatsApp e pergunte como começar.",
+  "Conte seu objetivo e veja por onde começar.",
+  "Veja as modalidades e combine uma visita.",
+  "Para quem nunca treinou e para quem quer voltar."
+ ],
+ "servicos": [
+  [
+   "Musculação",
+   "Para ganhar força e disposição."
+  ],
+  [
+   "Treino orientado",
+   "Com acompanhamento durante a aula."
+  ],
+  [
+   "Aulas em grupo",
+   "Para treinar em companhia."
+  ],
+  [
+   "Alongamento",
+   "Mobilidade e menos tensão."
+  ]
+ ],
+ "diferenciais": [
+  [
+   "Conheça antes",
+   "Combine uma visita pelo WhatsApp."
+  ],
+  [
+   "No seu nível",
+   "O treino começa de onde você está."
+  ],
+  [
+   "Encaixe na rotina",
+   "Pergunte os horários das aulas."
+  ]
+ ],
+ "perguntas": [
+  [
+   "Nunca treinei. Posso começar?",
+   "Pode. Conte isso no WhatsApp e combine o primeiro dia."
+  ],
+  [
+   "Quais são os planos?",
+   "Peça os valores pelo WhatsApp."
+  ],
+  [
+   "Preciso de atestado?",
+   "Pergunte antes da primeira aula."
+  ]
+ ],
+ "chamadas": [
+  [
+   "Que dia você começa?",
+   "Mande uma mensagem e combine uma visita."
+  ],
+  [
+   "Venha conhecer o espaço",
+   "Chame no WhatsApp e escolha o horário."
+  ]
+ ],
+ "comuns": [
+  "musculacao",
+  "treino",
+  "aula",
+  "grupo",
+  "alongamento",
+  "funcional",
+  "pilates",
+  "yoga",
+  "danca",
+  "luta",
+  "spinning",
+  "crossfit",
+  "personal",
+  "avaliacao",
+  "infantil",
+  "natacao",
+  "hidroginastica",
+  "cardio",
+  "zumba"
+ ],
+ "imagem_capa": "small bright gym interior with weights and mats, daylight, no people, no logos",
+ "imagem_item": "dumbbells and a towel on a rubber floor"
+}

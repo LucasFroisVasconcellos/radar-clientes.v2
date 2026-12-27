@@ -1,0 +1,127 @@
+{
+ "nome": "Salão de beleza",
+ "visual": "salao",
+ "chaves": [
+  "salao",
+  "cabeleireir",
+  "beleza",
+  "manicure",
+  "unha",
+  "esmalteria",
+  "estetica",
+  "sobrancelha",
+  "cilios"
+ ],
+ "titulos": [
+  "Seu cabelo do jeito que você imaginou",
+  "Um tempo só seu, em {cidade}",
+  "Cabelo, unha e cuidado",
+  "Beleza com calma e capricho",
+  "Entre, sente e deixe com a gente"
+ ],
+ "apoios": [
+  "Escolha o cuidado e combine o horário pelo WhatsApp.",
+  "Do corte à unha, tudo no mesmo lugar.",
+  "Conte o que você quer e {nome} indica um caminho.",
+  "Veja os serviços e chame para tirar dúvidas."
+ ],
+ "servicos": [
+  [
+   "Corte feminino",
+   "Pensado para o seu tipo de cabelo."
+  ],
+  [
+   "Coloração",
+   "Raiz, tom sobre tom ou mudança completa."
+  ],
+  [
+   "Mechas",
+   "Luzes e iluminado no tom que combina com você."
+  ],
+  [
+   "Escova",
+   "Lisa, modelada ou com ondas."
+  ],
+  [
+   "Hidratação",
+   "Tratamento para fios secos ou com química."
+  ],
+  [
+   "Manicure e pedicure",
+   "Unhas cuidadas e esmaltadas."
+  ],
+  [
+   "Sobrancelha",
+   "Desenho e limpeza."
+  ],
+  [
+   "Penteado",
+   "Para festa, formatura ou casamento."
+  ]
+ ],
+ "diferenciais": [
+  [
+   "Conversa antes da tesoura",
+   "Você explica o que quer e entende o que vai ser feito."
+  ],
+  [
+   "Horário combinado",
+   "Mande mensagem e escolha um horário."
+  ],
+  [
+   "Tudo num lugar só",
+   "Cabelo, unhas e sobrancelha na mesma visita."
+  ]
+ ],
+ "perguntas": [
+  [
+   "Preciso marcar?",
+   "Chame no WhatsApp e combine o seu horário."
+  ],
+  [
+   "Quanto custa?",
+   "Depende do tamanho do cabelo e do serviço. Peça o valor pelo WhatsApp."
+  ],
+  [
+   "Quanto tempo demora?",
+   "Varia com o serviço. A gente diz o tempo antes de marcar."
+  ]
+ ],
+ "chamadas": [
+  [
+   "Que tal se cuidar esta semana?",
+   "Mande uma mensagem e escolha o seu horário."
+  ],
+  [
+   "Conte o que você quer mudar",
+   "A conversa começa pelo WhatsApp."
+  ]
+ ],
+ "comuns": [
+  "corte",
+  "cabelo",
+  "coloracao",
+  "tintura",
+  "mechas",
+  "luzes",
+  "escova",
+  "progressiva",
+  "botox",
+  "hidratacao",
+  "manicure",
+  "pedicure",
+  "unha",
+  "gel",
+  "sobrancelha",
+  "penteado",
+  "maquiagem",
+  "cilios",
+  "depilacao",
+  "limpeza de pele",
+  "massagem",
+  "selagem",
+  "alongamento"
+ ],
+ "imagem_capa": "bright small beauty salon interior, arched mirror, soft daylight, empty room",
+ "imagem_item": "hair brushes and flowers on a light marble counter"
+}

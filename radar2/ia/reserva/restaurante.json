@@ -1,0 +1,122 @@
+{
+ "nome": "Restaurante",
+ "visual": "lanchonete",
+ "chaves": [
+  "restaurante",
+  "marmit",
+  "churrasc",
+  "comida",
+  "self service",
+  "padaria",
+  "confeitaria",
+  "cafeteria",
+  "cafe",
+  "doce",
+  "bolo"
+ ],
+ "titulos": [
+  "Comida boa em {cidade}",
+  "A mesa está posta",
+  "Sabor de comida feita com calma",
+  "Vem almoçar com a gente",
+  "Pergunte o que tem hoje"
+ ],
+ "apoios": [
+  "Veja o que servimos e pergunte o cardápio de hoje pelo WhatsApp.",
+  "Para comer aqui ou levar para casa.",
+  "{nome} fica em {cidade}. Venha conhecer.",
+  "Escolha, peça e aproveite."
+ ],
+ "servicos": [
+  [
+   "Prato do dia",
+   "Pergunte o de hoje pelo WhatsApp."
+  ],
+  [
+   "Marmita",
+   "Para levar ao trabalho ou para casa."
+  ],
+  [
+   "Porções",
+   "Para dividir."
+  ],
+  [
+   "Sobremesas",
+   "O doce depois do almoço."
+  ],
+  [
+   "Bebidas",
+   "Sucos, refrigerante e água."
+  ],
+  [
+   "Encomendas",
+   "Para festas e reuniões. Combine antes."
+  ]
+ ],
+ "diferenciais": [
+  [
+   "Cardápio pelo WhatsApp",
+   "Pergunte o que tem hoje antes de sair de casa."
+  ],
+  [
+   "Para levar",
+   "Peça e combine a retirada."
+  ],
+  [
+   "Encomendas",
+   "Diga a data e a quantidade de pessoas."
+  ]
+ ],
+ "perguntas": [
+  [
+   "Vocês entregam?",
+   "Mande seu endereço no WhatsApp e confirme."
+  ],
+  [
+   "Precisa reservar?",
+   "Para grupos, avise antes pelo WhatsApp."
+  ],
+  [
+   "Tem opção sem carne?",
+   "Pergunte o que há no cardápio de hoje."
+  ]
+ ],
+ "chamadas": [
+  [
+   "O que vai ser hoje?",
+   "Pergunte o cardápio pelo WhatsApp."
+  ],
+  [
+   "Guarde um lugar na mesa",
+   "Chame no WhatsApp e avise quantos vêm."
+  ]
+ ],
+ "comuns": [
+  "prato",
+  "almoco",
+  "jantar",
+  "marmita",
+  "porcao",
+  "sobremesa",
+  "bebida",
+  "encomenda",
+  "bolo",
+  "doce",
+  "torta",
+  "pao",
+  "salgado",
+  "cafe",
+  "churrasco",
+  "massa",
+  "salada",
+  "suco",
+  "buffet",
+  "self service",
+  "feijoada",
+  "lanche",
+  "festa",
+  "kit"
+ ],
+ "imagem_capa": "cozy small restaurant dining room, wooden tables, daylight, no people, no signs",
+ "imagem_item": "homemade food served on a ceramic plate, top view"
+}

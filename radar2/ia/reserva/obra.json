@@ -1,0 +1,129 @@
+{
+ "nome": "Serviços para casa",
+ "visual": "geral",
+ "chaves": [
+  "eletric",
+  "encanador",
+  "pedreiro",
+  "constru",
+  "marcen",
+  "serralher",
+  "vidrac",
+  "pintor",
+  "chaveiro",
+  "jardin",
+  "ar condicionado",
+  "reforma",
+  "desentup",
+  "dedetiz"
+ ],
+ "titulos": [
+  "Resolva o que está parado em casa",
+  "Serviços para casa em {cidade}",
+  "Conte o que precisa. A gente vai ver",
+  "Da visita ao serviço pronto",
+  "Sua casa em ordem"
+ ],
+ "apoios": [
+  "Mande uma foto pelo WhatsApp e combine a visita.",
+  "Você sabe o que vai ser feito antes de começar.",
+  "{nome} atende {cidade} e região. Consulte o seu endereço.",
+  "Descreva o problema e peça o orçamento."
+ ],
+ "servicos": [
+  [
+   "Visita e orçamento",
+   "Para ver o serviço de perto."
+  ],
+  [
+   "Instalação",
+   "Feita com medida e cuidado."
+  ],
+  [
+   "Conserto",
+   "Para o que quebrou ou parou."
+  ],
+  [
+   "Manutenção",
+   "Para não quebrar de novo."
+  ],
+  [
+   "Serviço sob medida",
+   "Feito para o seu espaço."
+  ]
+ ],
+ "diferenciais": [
+  [
+   "Mande uma foto",
+   "Já ajuda a entender o serviço."
+  ],
+  [
+   "Combinado antes",
+   "Prazo e valor conversados antes de começar."
+  ],
+  [
+   "Atendimento em casa",
+   "Marque um dia para a visita."
+  ]
+ ],
+ "perguntas": [
+  [
+   "Como peço orçamento?",
+   "Mande uma foto e o endereço pelo WhatsApp."
+  ],
+  [
+   "Atende a minha região?",
+   "Diga seu bairro no WhatsApp e confirme."
+  ],
+  [
+   "Quem compra o material?",
+   "Combinamos isso no orçamento."
+  ]
+ ],
+ "chamadas": [
+  [
+   "Tem algo para consertar?",
+   "Mande uma foto pelo WhatsApp."
+  ],
+  [
+   "Tire essa pendência da lista",
+   "Combine uma visita."
+  ]
+ ],
+ "comuns": [
+  "visita",
+  "orcamento",
+  "instalacao",
+  "conserto",
+  "manutencao",
+  "sob medida",
+  "eletric",
+  "hidraulic",
+  "pintura",
+  "reforma",
+  "alvenaria",
+  "piso",
+  "telhado",
+  "movel",
+  "porta",
+  "janela",
+  "portao",
+  "grade",
+  "vidro",
+  "box",
+  "espelho",
+  "chave",
+  "fechadura",
+  "jardim",
+  "limpeza",
+  "desentupimento",
+  "dedetizacao",
+  "tomada",
+  "iluminacao",
+  "ar condicionado",
+  "armario",
+  "cozinha"
+ ],
+ "imagem_capa": "tidy craftsman workshop with wooden bench and tools, daylight, no people",
+ "imagem_item": "hand tools arranged on a wooden board, top view"
+}

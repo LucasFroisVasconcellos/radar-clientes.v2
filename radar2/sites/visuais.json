@@ -1,0 +1,22 @@
+{
+ "geral": {"nome": "Geral",
+  "paletas": [["#1d4e89","#f2a541","#ffffff","#14202e"],["#1f6f5c","#e2a03f","#fbfcfa","#16201d"],["#7a2e3a","#d9a05b","#fffdfa","#24161a"],["#2b2d42","#ef6f6c","#f7f7fa","#1d1e2c"],["#3f4b8c","#7fd1ae","#ffffff","#191c33"],["#0f5257","#f28f3b","#f6faf9","#0e2426"],["#5b3a8c","#ffc145","#fdfcff","#221635"]],
+  "fontes": [["bricolage","figtree"],["manrope","manrope"],["fraunces","figtree"],["bricolage","manrope"]],
+  "raios": [0,6,14,22], "capas": ["dividida","letras","bloco","cheia"]},
+ "lanchonete": {"nome": "Lanchonete",
+  "paletas": [["#c62f1d","#ffc52e","#fff8e8","#2a1410"],["#1e1b18","#ffb703","#fffaf0","#1e1b18"],["#0b6e4f","#ffcf3f","#fdf9ee","#14231c"],["#b3261e","#f4e3c1","#ffffff","#27100d"],["#e4572e","#17345c","#fffaf3","#1b1f2a"],["#7b1e3a","#ffb84c","#fff7ef","#2b0f18"]],
+  "fontes": [["oswald","figtree"],["bricolage","figtree"],["oswald","manrope"]],
+  "raios": [0,8,16], "capas": ["bloco","letras","dividida","cheia"]},
+ "petshop": {"nome": "Pet shop",
+  "paletas": [["#1b6ca8","#ffb84d","#f7fbff","#12293b"],["#2f7d5b","#ffd166","#fbfdf6","#15291f"],["#6c4ab6","#ffb3c6","#fdfbff","#251a40"],["#d1495b","#66c3c0","#fffafa","#2e1519"],["#00798c","#f6ae2d","#f8fdfd","#0d2a2f"],["#374785","#f8a488","#fafbff","#171d38"]],
+  "fontes": [["nunito","nunito"],["nunito","figtree"],["bricolage","nunito"]],
+  "raios": [18,24,32], "capas": ["dividida","bloco","letras","cheia"]},
+ "salao": {"nome": "Salão de beleza",
+  "paletas": [["#8c3b4a","#e8b4a0","#fffaf7","#2c161b"],["#5c4742","#d9a48f","#fdf8f4","#2a1f1c"],["#3d3a5c","#e3b7c8","#fcfafd","#1f1d30"],["#2f5d50","#e6c79c","#fbfaf5","#172922"],["#a23e48","#f3d9c9","#ffffff","#2b1215"],["#6b2d5c","#f0a6ca","#fffafd","#27101f"]],
+  "fontes": [["fraunces","figtree"],["fraunces","manrope"],["manrope","figtree"]],
+  "raios": [4,14,26], "capas": ["dividida","bloco","cheia","letras"]},
+ "barbearia": {"nome": "Barbearia",
+  "paletas": [["#1b3a57","#c8402f","#f6f3ec","#141b22"],["#1f1f1f","#d3a04d","#faf7f0","#1a1a1a"],["#3a2a20","#d98e3f","#f8f2e9","#1f1610"],["#14403a","#d9a441","#f5f5ee","#0f2320"],["#7d1f1f","#e0c097","#fbf6ef","#211111"],["#23395b","#e07a3f","#f7f8fa","#121b2b"]],
+  "fontes": [["oswald","figtree"],["oswald","manrope"],["bricolage","figtree"]],
+  "raios": [0,4,8], "capas": ["cheia","dividida","letras","bloco"]}
+}

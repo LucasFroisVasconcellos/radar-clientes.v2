@@ -1,0 +1,77 @@
+{
+ "nome": "Negócio local",
+ "visual": "geral",
+ "chaves": [],
+ "titulos": [
+  "{nome}, em {cidade}",
+  "Fale com quem resolve",
+  "Conheça {nome}",
+  "Perto de você, em {cidade}",
+  "Venha falar com a gente"
+ ],
+ "apoios": [
+  "Veja o que fazemos e chame no WhatsApp.",
+  "Conte o que você precisa e a gente responde.",
+  "Atendimento em {cidade}.",
+  "Tire suas dúvidas antes de vir."
+ ],
+ "servicos": [
+  [
+   "Atendimento",
+   "Conte o que você precisa."
+  ],
+  [
+   "Orçamento",
+   "Peça pelo WhatsApp."
+  ],
+  [
+   "Visita",
+   "Combine um dia."
+  ]
+ ],
+ "diferenciais": [
+  [
+   "Resposta na conversa",
+   "Pergunte pelo WhatsApp."
+  ],
+  [
+   "Combinado antes",
+   "Você sabe o que esperar."
+  ],
+  [
+   "Perto de você",
+   "Em {cidade}."
+  ]
+ ],
+ "perguntas": [
+  [
+   "Como falo com vocês?",
+   "Pelo WhatsApp, neste site."
+  ],
+  [
+   "Onde fica?",
+   "Veja o endereço nesta página."
+  ],
+  [
+   "Como peço um orçamento?",
+   "Conte o que precisa pelo WhatsApp."
+  ]
+ ],
+ "chamadas": [
+  [
+   "Vamos conversar?",
+   "Mande uma mensagem pelo WhatsApp."
+  ],
+  [
+   "Conte o que você precisa",
+   "A conversa começa no WhatsApp."
+  ]
+ ],
+ "comuns": [
+  "atendimento",
+  "orcamento",
+  "visita"
+ ],
+ "imagem_capa": "tidy small local business reception, plants, daylight, no people, no signs",
+ "imagem_item": "simple stationery and a plant on a desk, top view"
+}

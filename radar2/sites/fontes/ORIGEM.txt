@@ -1,0 +1,8 @@
+Fontes dos sites, sem mudanca, do pacote @fontsource-variable (npm), subconjunto latin, em 25/12/2026. Licenca SIL OFL 1.1, uma por familia.
+bricolage 5.3.2 | figtree 6.0.0 | fraunces 6.0.0 | nunito 6.0.0 | oswald 5.3.1 | manrope 6.0.0
+183c5d98c55eca732194a0ed8ffa9c41621d573e6ffc95a0117953c9f981ced4 *bricolage.woff2
+85d7f36bea5381fb9d47b8bf214dcac04a358c7f8676cb186cf0ecbc4ca3968f *figtree.woff2
+108c2482d472df275a8e92064d6cb0e8bc60e15d89c36b87f42c9172ee98ec51 *fraunces.woff2
+8f0d4877beac82c6ff9ebc3ea7192e5e711aec7dd6dce36fb82f1461544c4a46 *manrope.woff2
+2ed2442e819cbe77b96c27d0f1e85c5bff74a08c5e062d33be7885f73b2a81aa *nunito.woff2
+bd73278ee0c50041b91b4c03d1229e35b501637f46b6409e7da2d3a758446ea5 *oswald.woff2

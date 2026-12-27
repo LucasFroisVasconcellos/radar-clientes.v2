@@ -1,0 +1,7 @@
+{
+  "name": "amostra-de-site",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "kv_namespaces": [{ "binding": "AMOSTRAS", "id": "PREENCHIDO_PELO_COMANDO_DO_GUIA" }]
+}
